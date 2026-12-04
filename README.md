@@ -30,11 +30,11 @@ kinda obsessive about everything i build
 <p align="center"><img src="assets/xp_banner.gif" width="720"></p>
 <p align="center">
 <sub>four paths, four kinds of work - every merged pull request lives here.<br>
-<b>162 merged prs</b> and counting; the quest renews itself with each new merge.</sub><br><br>
+<b>163 merged prs</b> and counting; the quest renews itself with each new merge.</sub><br><br>
 <a href="#user-content-xp-mind"><b>心 the way of the mind</b> · 23</a> &nbsp;·&nbsp;
 <a href="#user-content-xp-blade"><b>刃 the way of the blade</b> · 9</a> &nbsp;·&nbsp;
 <a href="#user-content-xp-chain"><b>鎖 the way of the chain</b> · 80</a> &nbsp;·&nbsp;
-<a href="#user-content-xp-scroll"><b>巻 the way of the scroll</b> · 50</a><br>
+<a href="#user-content-xp-scroll"><b>巻 the way of the scroll</b> · 51</a><br>
 </p>
 </details>
 
@@ -229,7 +229,7 @@ kinda obsessive about everything i build
 </details>
 
 <details name="xp">
-<summary><b>巻 the way of the scroll</b> - the formstr suite, shipped · <b>50 merged prs</b></summary>
+<summary><b>巻 the way of the scroll</b> - the formstr suite, shipped · <b>51 merged prs</b></summary>
 <a id="xp-scroll"></a>
 <p align="center"><img src="assets/xp_scroll.gif" width="560"></p>
 <p align="center"><b>formstr, aossie &amp; community</b></p>
@@ -278,7 +278,8 @@ kinda obsessive about everything i build
 <sub><a href="https://github.com/formstr-hq/sheets/pull/4"><b>#4</b></a> What this does A canvas grid package (packages/sheets-grid) and the editing features around it, for big sheets: formulas typed in cells with… · nov 27, 2026</sub><br>
 <sub><a href="https://github.com/formstr-hq/sheets/pull/3"><b>#3</b></a> Part 1 of 4 of a stacked series (1 storage, 2 big-sheet grid, 3 own grid everywhere and FortuneSheet removed, 4 formulas by id) · nov 27, 2026</sub><br>
 <br>
-<sub><b>NethermindEth/nethermind</b> · 3 merged</sub><br>
+<sub><b>NethermindEth/nethermind</b> · 4 merged</sub><br>
+<sub><a href="https://github.com/NethermindEth/nethermind/pull/16251"><b>#16251</b></a> Fixes #16187 Changes Add JsonRpc.MaxFiltersPerClient (default 1000, 0 lifts the limit) · dec 4, 2026</sub><br>
 <sub><a href="https://github.com/NethermindEth/nethermind/pull/16508"><b>#16508</b></a> Fixes #14561 Changes ethnewBlockFilter results now come from canonical additions instead of BranchProcessor.BlockProcessed · dec 1, 2026</sub><br>
 <sub><a href="https://github.com/NethermindEth/nethermind/pull/16507"><b>#16507</b></a> Fixes #16255 Changes ethblobBaseFee now returns the base fee per blob gas of the next block (the child of the latest block) instead of the latest… · dec 1, 2026</sub><br>
 <sub><a href="https://github.com/NethermindEth/nethermind/pull/14992"><b>#14992</b></a> Changes Set the shared verification-work floor to 100000, while retaining a named 300000 default in TxPoolConfig and its configuration metadata · oct 22, 2026</sub><br>
