@@ -12,12 +12,9 @@
 
 ```text
 cs ’28
-evm, backend & genai - defi native, eth ftw
+evm, backend & genai - defi native
 kinda obsessive about everything i build
 ```
-
-<a name="top"></a>
-
 
 <!-- contribution-quest:begin -->
 
@@ -319,10 +316,10 @@ kinda obsessive about everything i build
 
 <!-- contribution-quest:end -->
 
-## ~/now
+## ~/recently
 
-- **formstr** (remote) - building formstr-drive & docs: privacy-preserving, decentralized file storage on **nostr** + **blossom**. a real alternative to traditional cloud.
-- **gsoc '26 @ aossie-org** - core architecture of a decentralized blockchain protocol: pow consensus, **libp2p** networking, mempool mechanics, transaction signing with **pynacl**.
+- **formstr** (remote, ended nov 2026) - built formstr-drive & docs: privacy-preserving, decentralized file storage on **nostr** + **blossom**. a real alternative to traditional cloud.
+- **gsoc '26 @ aossie-org** (ended oct 2026) - core architecture of a decentralized blockchain protocol: pow consensus, **libp2p** networking, mempool mechanics, transaction signing with **pynacl**.
 
 ## ~/live products
 
@@ -330,6 +327,7 @@ products i shipped and run live:
 
 - **paperly** - [paperly0.vercel.app](https://paperly0.vercel.app) · research papers, understood
 - **doxuflow** - [doxu-flow.vercel.app](https://doxu-flow.vercel.app)
+- **wot-pay** - [wot-pay.vercel.app](https://wot-pay.vercel.app) · scan a upi qr, settle in sats
 
 ## ~/selected work
 
