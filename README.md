@@ -12,7 +12,7 @@
 
 ```text
 cs ’28
-evm, backend & genai - defi native
+backend & genai - decentralised
 kinda obsessive about everything i build
 ```
 
@@ -316,10 +316,10 @@ kinda obsessive about everything i build
 
 <!-- contribution-quest:end -->
 
-## ~/recently
+## ~/now
 
-- **formstr** (remote, ended nov 2026) - built formstr-drive & docs: privacy-preserving, decentralized file storage on **nostr** + **blossom**. a real alternative to traditional cloud.
-- **gsoc '26 @ aossie-org** (ended oct 2026) - core architecture of a decentralized blockchain protocol: pow consensus, **libp2p** networking, mempool mechanics, transaction signing with **pynacl**.
+- **formstr** (remote) - building formstr-drive & docs: privacy-preserving, decentralized file storage on **nostr** + **blossom**. a real alternative to traditional cloud.
+- **gsoc '26 @ aossie-org** - core architecture of a decentralized blockchain protocol: pow consensus, **libp2p** networking, mempool mechanics, transaction signing with **pynacl**.
 
 ## ~/live products
 
