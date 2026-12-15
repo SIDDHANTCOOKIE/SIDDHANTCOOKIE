@@ -27,11 +27,11 @@ kinda obsessive about everything i build
 <p align="center"><img src="assets/xp_banner.gif" width="720"></p>
 <p align="center">
 <sub>four paths, four kinds of work - every merged pull request lives here.<br>
-<b>163 merged prs</b> and counting; the quest renews itself with each new merge.</sub><br><br>
+<b>165 merged prs</b> and counting; the quest renews itself with each new merge.</sub><br><br>
 <a href="#user-content-xp-mind"><b>心 the way of the mind</b> · 23</a> &nbsp;·&nbsp;
 <a href="#user-content-xp-blade"><b>刃 the way of the blade</b> · 9</a> &nbsp;·&nbsp;
 <a href="#user-content-xp-chain"><b>鎖 the way of the chain</b> · 80</a> &nbsp;·&nbsp;
-<a href="#user-content-xp-scroll"><b>巻 the way of the scroll</b> · 51</a><br>
+<a href="#user-content-xp-scroll"><b>巻 the way of the scroll</b> · 53</a><br>
 </p>
 </details>
 
@@ -226,7 +226,7 @@ kinda obsessive about everything i build
 </details>
 
 <details name="xp">
-<summary><b>巻 the way of the scroll</b> - the formstr suite, shipped · <b>51 merged prs</b></summary>
+<summary><b>巻 the way of the scroll</b> - the formstr suite, shipped · <b>53 merged prs</b></summary>
 <a id="xp-scroll"></a>
 <p align="center"><img src="assets/xp_scroll.gif" width="560"></p>
 <p align="center"><b>formstr, aossie &amp; community</b></p>
@@ -288,6 +288,10 @@ kinda obsessive about everything i build
 <sub><b>AOSSIE-Org/SocialShareButton</b> · 2 merged</sub><br>
 <sub><a href="https://github.com/AOSSIE-Org/SocialShareButton/pull/131"><b>#131</b></a> Addressed Issues: This PR introduces an automated workflow that labels pull requests with merge conflicts using eps1lon/actions-label-merge-conflict · mar 25, 2026</sub><br>
 <sub><a href="https://github.com/AOSSIE-Org/SocialShareButton/pull/117"><b>#117</b></a> Check one of the checkboxes below: This PR does not contain AI-generated code at all · mar 22, 2026</sub><br>
+<br>
+<sub><b>brandontautuan/totem-router</b> · 2 merged</sub><br>
+<sub><a href="https://github.com/brandontautuan/totem-router/pull/3"><b>#3</b></a> An upstream change to any of them would silently change routing decisions and the published 464/466, and runeval.py --reference would report fewer… · dec 14, 2026</sub><br>
+<sub><a href="https://github.com/brandontautuan/totem-router/pull/2"><b>#2</b></a> Serve/serverouter.py re-implemented request validation instead of calling totemrouter.validate(), and its copy is looser · dec 14, 2026</sub><br>
 <br>
 <sub><b>AOSSIE-Org/Template-Repo</b> · 1 merged</sub><br>
 <sub><a href="https://github.com/AOSSIE-Org/Template-Repo/pull/106"><b>#106</b></a> We encourage contributors to use AI tools responsibly when creating Pull Requests · may 15, 2026</sub><br>
